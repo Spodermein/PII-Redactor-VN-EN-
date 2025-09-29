@@ -1,0 +1,27 @@
+version: 1
+mask:
+  NAME: "[NAME]"
+  PHONE: "[PHONE]"
+  EMAIL: "[EMAIL]"
+  ADDRESS: "[ADDRESS]"
+  ID: "[ID]"
+  DATE: "[DATE]"
+strategy:
+  NAME: "full"
+  PHONE: "full"
+  EMAIL: "full"
+  ADDRESS: "full"
+  ID: "hash"
+  DATE: "full"
+partial:
+  keep_start: 2
+  keep_end: 2
+hash:
+  algo: "sha256"
+rewrite:
+  enabled: true
+  target_similarity: 0.90
+languages: ["vi", "en"]
+thresholds:
+  ner_confidence: 0.55
+  escalate_to_llm: 0.40

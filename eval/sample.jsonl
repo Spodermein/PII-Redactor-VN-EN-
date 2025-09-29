@@ -1,0 +1,2 @@
+{"text":"Tên tôi là Lan, số 0912345678.","labels":[{"type":"NAME","start":11,"end":14},{"type":"PHONE","start":20,"end":30}]}
+{"text":"Email: a.b@example.com; gặp 20/08/2003.","labels":[{"type":"EMAIL","start":7,"end":22},{"type":"DATE","start":29,"end":39}]}
